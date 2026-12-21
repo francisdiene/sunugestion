@@ -50,7 +50,7 @@ export default function RegisterPage() {
     <main style={{ minHeight: '100vh', display: 'flex', background: '#f8f9fa', fontFamily: 'Inter, sans-serif' }}>
 
       {/* Panel gauche */}
-      <div style={{ width: 420, background: '#0a1628', display: 'flex', flexDirection: 'column', justifyContent: 'center', padding: '48px 40px', flexShrink: 0 }}>
+      <div className="auth-side" style={{ width: 420, background: '#0a1628', display: 'flex', flexDirection: 'column', justifyContent: 'center', padding: '48px 40px', flexShrink: 0 }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: 12, marginBottom: 48 }}>
           <div style={{ width: 44, height: 44, borderRadius: 12, background: 'linear-gradient(135deg,#1d9e75,#0f6e56)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 20, fontWeight: 800, color: '#fff' }}>S</div>
           <div>

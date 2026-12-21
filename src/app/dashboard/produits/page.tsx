@@ -260,7 +260,7 @@ export default function ProduitsPage() {
             {/* ── MODE APERÇU ── */}
             {modalMode === 'apercu' && (
               <div style={{ padding: 24 }}>
-                <div style={{ display: 'flex', gap: 20, marginBottom: 24 }}>
+                <div style={{ display: 'flex', flexWrap: 'wrap', gap: 20, marginBottom: 24 }}>
                   {/* Image */}
                   <div style={{ flexShrink: 0, width: 140, height: 140, borderRadius: 12, overflow: 'hidden', background: '#f7f8fa', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
                     {selectedProduit.image_url

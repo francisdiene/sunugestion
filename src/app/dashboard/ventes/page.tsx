@@ -173,14 +173,14 @@ export default function VentesPage() {
               <input type="date" value={form.date_vente} onChange={e => setForm({ ...form, date_vente: e.target.value })} style={inputStyle} /></div>
           </div>
 
-          <div style={{ marginBottom: 16 }}>
-            <div style={{ display: 'grid', gridTemplateColumns: '2fr 1fr 1.2fr 0.8fr 0.8fr 32px', gap: 8, marginBottom: 8 }}>
+          <div style={{ marginBottom: 16, overflowX: 'auto' }}>
+            <div style={{ display: 'grid', gridTemplateColumns: '2fr 1fr 1.2fr 0.8fr 0.8fr 32px', gap: 8, marginBottom: 8, minWidth: 520 }}>
               {['Produit / Désignation', 'Qté', 'Prix unitaire', 'Remise %', 'TVA %', ''].map(h => (
                 <div key={h} style={{ fontSize: 11, color: '#aaa', fontWeight: 600 }}>{h}</div>
               ))}
             </div>
             {lignes.map((l, i) => (
-              <div key={i} style={{ display: 'grid', gridTemplateColumns: '2fr 1fr 1.2fr 0.8fr 0.8fr 32px', gap: 8, marginBottom: 8 }}>
+              <div key={i} style={{ display: 'grid', gridTemplateColumns: '2fr 1fr 1.2fr 0.8fr 0.8fr 32px', gap: 8, marginBottom: 8, minWidth: 520 }}>
                 <select value={l.produit_id} onChange={e => selectProduit(i, e.target.value)} style={inputStyle}>
                   <option value="">-- Sélectionner --</option>
                   {produits.map(p => <option key={p.id} value={p.id}>{p.nom}</option>)}

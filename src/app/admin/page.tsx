@@ -83,7 +83,7 @@ export default function AdminPage() {
 
         {/* KPIs */}
         {stats && (
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(5, 1fr)', gap: 14, marginBottom: 28 }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 150px), 1fr))', gap: 14, marginBottom: 28 }}>
             {[
               { label: 'Boutiques', value: stats.nb_tenants, color: '#0a1628', bg: '#e8ecf2' },
               { label: 'Plan Pro', value: stats.nb_pro, color: '#0f6e56', bg: '#e8f8f2' },
@@ -100,10 +100,10 @@ export default function AdminPage() {
         )}
 
         {/* Recherche */}
-        <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: 16, gap: 12 }}>
+        <div style={{ display: 'flex', justifyContent: 'space-between', flexWrap: 'wrap', marginBottom: 16, gap: 12 }}>
           <input placeholder="🔍 Rechercher une boutique..."
             value={search} onChange={e => setSearch(e.target.value)}
-            style={{ padding: '10px 14px', borderRadius: 8, border: '1px solid #e0e0e0', fontSize: 13, outline: 'none', width: 300 }} />
+            style={{ padding: '10px 14px', borderRadius: 8, border: '1px solid #e0e0e0', fontSize: 13, outline: 'none', width: '100%', maxWidth: 300 }} />
           <div style={{ fontSize: 13, color: '#888', display: 'flex', alignItems: 'center' }}>
             {tenantsFiltres.length} boutique(s)
           </div>

@@ -66,9 +66,23 @@ textarea {
   min-width: 0;
 }
 
-/* Tableaux : leur conteneur doit gérer le défilement */
+/* Tableaux : le conteneur direct défile horizontalement au lieu de couper le contenu
+   (écrase les overflow:hidden inline posés sur les wrappers) */
+:is(div, section):has(> table) {
+  overflow-x: auto !important;
+  -webkit-overflow-scrolling: touch;
+}
+
 table {
   max-width: 100%;
+  min-width: 560px;
+}
+
+/* Pages d'authentification : panneau latéral masqué sur mobile */
+@media (max-width: 768px) {
+  .auth-side {
+    display: none !important;
+  }
 }
 
 /* Liens et textes longs */
